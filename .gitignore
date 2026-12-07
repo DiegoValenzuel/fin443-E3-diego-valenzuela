@@ -1,0 +1,22 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+# Python
+__pycache__/
+*.pyc
+# Datos del curso y salidas: NO se suben
+base_E3/
+datos/
+*.zip
+salida*/
+/precios_*.csv
+/maestro_emisores.csv
+/tipo_cambio.csv
+/eventos_corporativos.csv
+/salidas_de_bolsa.csv
+/carteras_*.csv
+/tbill_3m.csv
+/tasas_mercado.csv
+/bonos_fondo.csv
+/parametros_*.csv
